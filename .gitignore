@@ -1,0 +1,9 @@
+# Generated scan output
+live_hosts.txt
+scan_results/
+*.log
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+*.swp
