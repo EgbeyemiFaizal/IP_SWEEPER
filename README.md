@@ -17,11 +17,11 @@ See [REQUIREMENTS.md](REQUIREMENTS.md). No Python or third-party Bash packages a
 sudo apt update
 sudo apt install bash iputils-ping coreutils
 
-git clone https://github.com/YOUR_USERNAME/ip-sweeper.git
+git clone https://github.com/EgbeyemiFaizal/IP_SWEEPER.git
 cd ip-sweeper
 chmod +x ip_sweeper.sh
 ```
-Replace the example clone URL with your repository URL after publishing. Alternatively, download the project ZIP.
+
 
 ## Usage
 ```bash
